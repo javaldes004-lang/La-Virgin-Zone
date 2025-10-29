@@ -1,0 +1,64 @@
+{
+    "products": [
+        {
+            "id": "alienware-laptop",
+            "name": "Laptop Alienware Area-51",
+            "price": 51999.99,
+            "image": "Alienware.jpg",
+            "description": "Laptop gamer de último modelo 2025: Alienware 16 Area-51.",
+            "category": "destacado",
+            "stock": 5,
+            "features": [
+                "Fibra de Carbono",
+                "Soporte de más de 300 fps",
+                "Procesador Intel Core i9",
+                "Sistema de refrigeración Cryo-Tech"
+            ]
+        },
+        {
+            "id": "mouse-aw610m",
+            "name": "Mouse Alienware AW610M",
+            "price": 1800.00,
+            "category": "accesorio",
+            "stock": 5
+        },
+        {
+            "id": "razer-blackshark-v2",
+            "name": "Audífonos Razer Blackshark V2",
+            "price": 1599.99,
+            "category": "accesorio",
+            "stock": 10
+        },
+        {
+            "id": "monitor-corsair-xeneon",
+            "name": "Monitor Corsair Xeneon Flex",
+            "price": 50999.99,
+            "category": "accesorio",
+            "stock": 3
+        },
+        {
+            "id": "rtx-5070",
+            "name": "RTX Nvidia 5070",
+            "price": 12599.00,
+            "category": "accesorio",
+            "stock": 5
+        }
+    ],
+    "testimonials": [
+        {
+            "quote": "¡Increíble! La mejor laptop que he tenido. El rendimiento es una locura y el diseño es espectacular. Totalmente recomendada.",
+            "author": "Mariana G.",
+            "source": "Compradora Verificada"
+        },
+        {
+            "quote": "El servicio al cliente fue de primera. Me ayudaron a elegir la tarjeta gráfica perfecta para mis necesidades y el envío fue rapidísimo.",
+            "author": "Carlos Mendoza",
+            "source": "Gamer Entusiasta"
+        },
+        {
+            "quote": "Precios muy competitivos y productos 100% originales. Compré un monitor y llegó en perfectas condiciones. Volveré a comprar sin duda.",
+            "author": "Sofía R.",
+            "source": "Cliente Frecuente"
+        }
+    ]
+}
